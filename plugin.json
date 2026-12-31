@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-astra",
+  "displayName": "Antigravity × Astra",
+  "version": "1.0.0",
+  "description": "Coordinate local coding tasks with Antigravity planning and independent verification while delegating implementation to Astra via Codex CLI.",
+  "author": {
+    "name": "fpy1013749313-alt",
+    "url": "https://github.com/fpy1013749313-alt"
+  },
+  "homepage": "https://github.com/fpy1013749313-alt/antigravity-astra",
+  "repository": "https://github.com/fpy1013749313-alt/antigravity-astra",
+  "suggestedPrompts": [
+    "使用 antigravity-astra，由你规划和验收，让 Astra 创建 proof.txt，内容为 SKILL_OK，核对内容并汇报",
+    "使用 antigravity-astra 分析当前项目的改动和风险（只读模式），再给出下一步实施计划",
+    "使用 antigravity-astra 拆解当前开发任务并派发给 Astra 执行，完成后独立运行测试验收"
+  ]
+}

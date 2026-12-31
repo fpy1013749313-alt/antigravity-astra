@@ -18,5 +18,3 @@ if(result.error) throw result.error;
 if(result.stdout) console.log(result.stdout);
 if(result.status!==0||!result.stdout.trim()) process.exit(result.status||1);
 if(mode!=='check' && !process.argv.includes('--stdout-only')) fs.writeFileSync(p.join(dir,'report-'+Date.now()+'.md'),result.stdout,{flag:'wx'});
-
-
